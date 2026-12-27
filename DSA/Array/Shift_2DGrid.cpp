@@ -8,6 +8,7 @@ vector<vector<int>> shiftGrid(vector<vector<int>> &grid, int k) {
     int m = grid.size();
     int n = grid[0].size();
     vector<vector<int>> result(m,vector<int>(n));
+    
     while(k > 0) {
         int last = grid[m-1][n-1];
 
