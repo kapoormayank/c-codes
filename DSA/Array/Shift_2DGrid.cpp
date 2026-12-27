@@ -33,8 +33,10 @@ vector<vector<int>> shiftGrid(vector<vector<int>> &grid, int k) {
             result[i][j] = grid[i][j];
         }
     }
+
     return result;
 }
+
 // Main function
 int main() {
     vector<vector<int>> grid = {
