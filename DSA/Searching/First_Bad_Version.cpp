@@ -12,7 +12,7 @@ bool isBadVersion(int version) {
 
 // First Bad Version Function
 int firstBadVersion(int n) {
-    int start = 0, end = n;
+    int start = 1, end = n;
     
     while(start <= end) {
         int mid = start + (end-start)/2;
@@ -30,7 +30,7 @@ int firstBadVersion(int n) {
 int main() {
     int n = 5;
     cout << "Input number n is : " << n << endl;
-    
+    cout << "First Bad Version of n : " << firstBadVersion(n) <<endl;
     return 0;
 }
 
