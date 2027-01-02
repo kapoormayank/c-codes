@@ -17,10 +17,13 @@ bool isUgly(int num) {
 int main(){
     int n = 10;
     cout << "Input Number is : " << n << endl;
+
     if(isUgly(n)) {
         cout << n << " is an Ugly Number" << endl;
-    } else {
+    } 
+    else {
         cout << n << " is not an Ugly Number" << endl;
     }
+    
     return 0;
 }
